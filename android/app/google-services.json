@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "568539712467",
+    "project_id": "nova-f4fad",
+    "storage_bucket": "nova-f4fad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568539712467:android:6e2fba5f4530796395bd26",
+        "android_client_info": {
+          "package_name": "com.example.project06"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdPfJxzUULKeC2RwYrt2UDGSobPzWC0rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
